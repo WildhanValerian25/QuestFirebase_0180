@@ -21,10 +21,10 @@ Aplikasi Data Siswa berbasis Android yang dibuat dengan Kotlin, Jetpack Compose,
 
 ## Hasil
 
-### 1. Tambah Data
+### 1.  Hasil Tambah Data pada Android
 <img width="300" alt="Form tambah data siswa" src="https://github.com/user-attachments/assets/519603e3-a0bd-4ebe-9aba-77086e5162bd" />
 
-### 2. Hasil Tambah Data pada Android
+### 2.Tambah Data
 <img width="300" alt="Daftar siswa di aplikasi Android" src="https://github.com/user-attachments/assets/94f03bd4-18fc-4ec4-8ed2-6227f2af4eca" />
 
 ### 3. Hasil Tambah Data pada Firebase
