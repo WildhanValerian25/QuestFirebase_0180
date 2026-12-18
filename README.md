@@ -30,5 +30,3 @@ Aplikasi Data Siswa berbasis Android yang dibuat dengan Kotlin, Jetpack Compose,
 ### 3. Hasil Tambah Data pada Firebase
 <img width="800" alt="Data siswa di Cloud Firestore" src="https://github.com/user-attachments/assets/1e603d30-1076-40be-bb81-87453c6af02e" />
 
-## Keterangan
-Kode awal project ini disusun dengan bantuan AI (Claude), dengan acuan repo [QuestFirebase_0220](https://github.com/Dioscuri222/QuestFirebase_0220).
