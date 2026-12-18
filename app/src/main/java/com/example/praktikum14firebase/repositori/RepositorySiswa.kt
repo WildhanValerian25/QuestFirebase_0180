@@ -6,6 +6,7 @@ import kotlinx.coroutines.tasks.await
 
 interface RepositorySiswa {
     suspend fun getDataSiswa(): List<Siswa>
+    suspend fun postDataSiswa(siswa: Siswa)
 }
 
 class FirebaseRepositorySiswa : RepositorySiswa {
@@ -21,5 +22,16 @@ class FirebaseRepositorySiswa : RepositorySiswa {
                 telpon = doc.getString("telpon") ?: ""
             )
         }
+    }
+
+    override suspend fun postDataSiswa(siswa: Siswa) {
+        val docRef = if (siswa.id == 0L) collection.document() else collection.document(siswa.id.toString())
+        val data = hashMapOf(
+            "id" to (siswa.id.takeIf { it != 0L } ?: docRef.id.hashCode().toLong()),
+            "nama" to siswa.nama,
+            "alamat" to siswa.alamat,
+            "telpon" to siswa.telpon
+        )
+        docRef.set(data).await()
     }
 }
