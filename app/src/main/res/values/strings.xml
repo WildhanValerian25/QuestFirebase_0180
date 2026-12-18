@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">Praktikum14Firebase</string>
+    <string name="app_name">Data Siswa</string>
+    <string name="entry_siswa">Tambah Siswa</string>
+    <string name="nama">Nama*</string>
+    <string name="alamat">Alamat*</string>
+    <string name="telpon">Telepon*</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="menyimpan">Menyimpan…</string>
+    <string name="gagal_simpan">Gagal menyimpan data. Periksa Rules Firestore, lalu coba lagi.</string>
+    <string name="required_field">*wajib diisi</string>
+    <string name="back">Kembali</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="kosong">Belum ada data siswa. Tekan + untuk menambah.</string>
+    <string name="retry">Coba Lagi</string>
 </resources>
