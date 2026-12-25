@@ -1,5 +1,6 @@
 package com.example.praktikum14firebase.view
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -71,6 +72,7 @@ fun HomeScreen(
     ) { innerPadding ->
         HomeBody(
             statusUiSiswa = viewModel.statusUiSiswa,
+            onSiswaClick = {},
             retryAction = viewModel::loadSiswa,
             modifier = Modifier
                 .padding(innerPadding)
@@ -82,6 +84,7 @@ fun HomeScreen(
 @Composable
 fun HomeBody(
     statusUiSiswa: StatusUiSiswa,
+    onSiswaClick: (Int) -> Unit,
     retryAction: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -89,6 +92,7 @@ fun HomeBody(
         is StatusUiSiswa.Loading -> LoadingScreen(modifier = modifier)
         is StatusUiSiswa.Success -> DaftarSiswa(
             itemSiswa = statusUiSiswa.siswa,
+            onSiswaClick = { onSiswaClick(it.id.toInt()) },
             modifier = modifier
         )
         is StatusUiSiswa.Error -> ErrorScreen(
@@ -122,6 +126,7 @@ fun ErrorScreen(retryAction: () -> Unit, modifier: Modifier = Modifier) {
 @Composable
 fun DaftarSiswa(
     itemSiswa: List<Siswa>,
+    onSiswaClick: (Siswa) -> Unit,
     modifier: Modifier = Modifier
 ) {
     if (itemSiswa.isEmpty()) {
@@ -134,7 +139,9 @@ fun DaftarSiswa(
         items(items = itemSiswa, key = { it.id }) { person ->
             ItemSiswa(
                 siswa = person,
-                modifier = Modifier.padding(dimensionResource(id = R.dimen.padding_small))
+                modifier = Modifier
+                    .padding(dimensionResource(id = R.dimen.padding_small))
+                    .clickable { onSiswaClick(person) }
             )
         }
     }
