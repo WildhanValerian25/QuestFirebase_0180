@@ -8,6 +8,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.praktikum14firebase.view.EntrySiswaScreen
 import com.example.praktikum14firebase.view.HomeScreen
+import com.example.praktikum14firebase.view.route.DestinasiDetail
 import com.example.praktikum14firebase.view.route.DestinasiEntry
 import com.example.praktikum14firebase.view.route.DestinasiHome
 
@@ -31,7 +32,10 @@ fun HostNavigasi(
     ) {
         composable(DestinasiHome.route) {
             HomeScreen(
-                navigateToItemEntry = { navController.navigate(DestinasiEntry.route) }
+                navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
+                navigateToItemUpdate = {
+                    navController.navigate("${DestinasiDetail.route}/$it")
+                }
             )
         }
         composable(DestinasiEntry.route) {
