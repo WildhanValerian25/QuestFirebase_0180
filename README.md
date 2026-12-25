@@ -46,5 +46,3 @@ Aplikasi Data Siswa berbasis Android yang dibuat dengan Kotlin, Jetpack Compose,
 ### 7. Hasil Setelah Data Dihapus pada Firebase
 <img width="800" alt="Data di Cloud Firestore setelah dihapus" src="https://github.com/user-attachments/assets/37c7098f-315f-4cef-862e-b4c5f27c8c64" />
 
-## Keterangan
-Kode awal project ini disusun dengan bantuan AI (Claude), dengan acuan repo [QuestFirebase_0220](https://github.com/Dioscuri222/QuestFirebase_0220).
